@@ -1,0 +1,16 @@
+{
+  "name": "pr-triage",
+  "version": "0.1.0",
+  "description": "Deterministic CI failure log parser and minimal repair scope emitter",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "5.8.2",
+    "vitest": "3.0.9",
+    "@types/node": "22.13.10"
+  }
+}
