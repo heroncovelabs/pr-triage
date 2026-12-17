@@ -27,3 +27,5 @@ export function buildTriageReport(
     suggestedVerifyCommand,
   };
 }
+export { parseCiLog } from "./parsers.js";
+export type { ParsedFailure } from "./parsers.js";
