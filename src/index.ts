@@ -27,5 +27,35 @@ export function buildTriageReport(
     suggestedVerifyCommand,
   };
 }
+
 export { parseCiLog } from "./parsers.js";
 export type { ParsedFailure } from "./parsers.js";
+export { classifyFailure } from "./classify.js";
+export type { ClassificationResult, FailureCategory } from "./classify.js";
+export { correlateFailures } from "./correlate.js";
+export type { ChangedFile, CorrelatedFailure, FailureInput } from "./correlate.js";
+export { renderTriageJson, renderTriageMarkdown } from "./render.js";
+export type { RenderMarkdownOptions, TriageFinding, TriageReport as RenderedTriageReport } from "./render.js";
+export { assessAgainstHistory } from "./history.js";
+export type { FlakeAssessment, HistoryRun } from "./history.js";
+export { buildSarifLog, normalizeArtifactUri, serializeSarifLog } from "./sarif.js";
+export type {
+  BuildSarifOptions,
+  SarifFailureRecord,
+  SarifLevel,
+  SarifLocation,
+  SarifLog,
+  SarifResult,
+  SarifRule,
+} from "./sarif.js";
+export {
+  buildFindings,
+  defaultIo,
+  EXIT_FAILURES,
+  EXIT_OK,
+  EXIT_USAGE,
+  parseArgs,
+  runCli,
+  USAGE,
+} from "./cli.js";
+export type { CliIo, CliOptions, OutputFormat } from "./cli.js";
